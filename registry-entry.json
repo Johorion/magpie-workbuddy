@@ -1,0 +1,12 @@
+{
+  "package": "magpie-workbuddy",
+  "name": "WorkBuddy 双区",
+  "providers": [
+    "workbuddy",
+    "workbuddy-ai"
+  ],
+  "summary": {
+    "en": "WorkBuddy China and WorkBuddy AI international as separate providers in one plugin: browser, desktop or API-key sign-in, an account-driven catalogue, streamed reasoning with tools, quotas, check-in and limited-time compensation.",
+    "zh": "WorkBuddy 国服与国际服各一个供应商：浏览器 / 桌面 / API Key 登录，模型目录随账号更新，推理流式带工具调用，额度、签到与限时补偿齐全。"
+  }
+}
